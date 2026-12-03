@@ -1,0 +1,10 @@
+{
+  "id": "capy",
+  "name": "Capy",
+  "version": "1.0.0",
+  "description": "A very calm capybara with sleepy, content eyes. Nothing rattles it: it types slowly, finishes everything, and relaxes in a steaming little hot-spring tub with a towel on its head.",
+  "authors": [{"name": "AntiGem", "github": "SantoshKurmi"}],
+  "license": "CC-BY-4.0",
+  "tags": ["capybara", "calm", "cute", "chill", "animal"],
+  "emoji": "🦫"
+}

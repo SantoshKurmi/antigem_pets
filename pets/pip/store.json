@@ -1,0 +1,10 @@
+{
+  "id": "pip",
+  "name": "Pip",
+  "version": "1.0.0",
+  "description": "A round, fluffy penguin chick that waddles across your screen, types with tiny flippers and does a belly slide when it's happy. Feed it a fish!",
+  "authors": [{"name": "AntiGem", "github": "SantoshKurmi"}],
+  "license": "CC-BY-4.0",
+  "tags": ["penguin", "bird", "cute", "winter"],
+  "emoji": "🐧"
+}

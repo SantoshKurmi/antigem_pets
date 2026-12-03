@@ -1,0 +1,20 @@
+{
+  "id": "sprout",
+  "name": "Sprout",
+  "version": "1.0.0",
+  "description": "A little seedling living in a terracotta pot. Its two leaves show how it feels: perky when happy, folded when sleepy, wilted when something breaks. Water it and watch it bloom!",
+  "authors": [
+    {
+      "name": "AntiGem",
+      "github": "SantoshKurmi"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "plant",
+    "garden",
+    "cute",
+    "pot"
+  ],
+  "emoji": "🌱"
+}

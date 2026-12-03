@@ -1,0 +1,10 @@
+{
+  "id": "hoot",
+  "name": "Hoot",
+  "version": "1.0.0",
+  "description": "A small scholarly owl in round glasses. Reads every line, takes notes and reviews your code, then spins its head all the way round when it's proud of the work.",
+  "authors": [{"name": "AntiGem", "github": "SantoshKurmi"}],
+  "license": "CC-BY-4.0",
+  "tags": ["owl", "bird", "cute", "scholar", "glasses"],
+  "emoji": "🦉"
+}

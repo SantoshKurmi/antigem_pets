@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AntiGem pet store entry (pets/<id>/store.json)",
+  "type": "object",
+  "required": ["id", "name", "version", "description", "authors", "license"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 40 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.-]+)?$" },
+    "description": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "authors": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["name"],
+        "properties": { "name": { "type": "string" }, "github": { "type": "string" }, "url": { "type": "string" } }
+      }
+    },
+    "license": { "enum": ["CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause"] },
+    "tags": { "type": "array", "maxItems": 8, "items": { "type": "string", "maxLength": 24 } },
+    "emoji": { "type": "string" },
+    "source": { "type": "string" },
+    "min_app": { "type": "string" }
+  }
+}

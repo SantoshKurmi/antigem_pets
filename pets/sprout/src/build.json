@@ -1,0 +1,385 @@
+{
+  "scale": 3,
+  "pixel_art": false,
+  "fps": 8,
+  "animations": {
+    "idle": {
+      "frames": "frames/idle",
+      "ms": [
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        70,
+        80,
+        70,
+        180
+      ]
+    },
+    "look": {
+      "frames": "frames/look",
+      "ms": [
+        200,
+        90,
+        400,
+        220,
+        90,
+        80,
+        90,
+        400,
+        220,
+        90,
+        150,
+        70
+      ]
+    },
+    "stretch": {
+      "frames": "frames/stretch",
+      "ms": [
+        150,
+        120,
+        110,
+        300,
+        250,
+        110,
+        110,
+        180,
+        200,
+        100
+      ]
+    },
+    "thinking": {
+      "frames": "frames/thinking",
+      "fps": 6
+    },
+    "working": {
+      "frames": "frames/working",
+      "fps": 8
+    },
+    "building": {
+      "frames": "frames/building",
+      "fps": 11
+    },
+    "juggling": {
+      "frames": "frames/juggling",
+      "fps": 10
+    },
+    "sweeping": {
+      "frames": "frames/sweeping",
+      "fps": 8
+    },
+    "notification": {
+      "frames": "frames/notification",
+      "fps": 8
+    },
+    "attention": {
+      "frames": "frames/attention",
+      "fps": 10
+    },
+    "error": {
+      "frames": "frames/error",
+      "fps": 6
+    },
+    "sleeping": {
+      "frames": "frames/sleeping",
+      "ms": 380
+    },
+    "waking": {
+      "frames": "frames/waking",
+      "loop": false,
+      "ms": [
+        150,
+        130,
+        110,
+        110,
+        180,
+        150,
+        110,
+        110,
+        120,
+        100
+      ]
+    },
+    "tapLeft": {
+      "frames": "frames/tapLeft",
+      "loop": false,
+      "ms": [
+        50,
+        80,
+        170,
+        110,
+        100
+      ]
+    },
+    "tapRight": {
+      "frames": "frames/tapRight",
+      "loop": false,
+      "ms": [
+        50,
+        80,
+        170,
+        110,
+        100
+      ]
+    },
+    "tickle": {
+      "frames": "frames/tickle",
+      "loop": false,
+      "ms": 100
+    },
+    "annoyed": {
+      "frames": "frames/annoyed",
+      "loop": false,
+      "ms": [
+        90,
+        90,
+        180,
+        140,
+        140,
+        140,
+        160,
+        140
+      ]
+    },
+    "drag": {
+      "frames": "frames/drag",
+      "fps": 10
+    },
+    "walk": {
+      "frames": "frames/walk",
+      "fps": 10
+    },
+    "dance": {
+      "frames": "frames/dance",
+      "fps": 9
+    },
+    "eat": {
+      "frames": "frames/eat",
+      "loop": false,
+      "ms": [
+        200,
+        110,
+        100,
+        90,
+        140,
+        150,
+        140,
+        140,
+        150,
+        150,
+        140,
+        120
+      ]
+    },
+    "special": {
+      "frames": "frames/special",
+      "loop": false,
+      "ms": [
+        140,
+        120,
+        120,
+        120,
+        100,
+        100,
+        160,
+        200,
+        200,
+        200,
+        200,
+        110,
+        100,
+        100
+      ]
+    }
+  },
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "working": [
+      "working"
+    ],
+    "juggling": [
+      "juggling"
+    ],
+    "sweeping": [
+      "sweeping"
+    ],
+    "notification": [
+      "notification"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "error": [
+      "error"
+    ],
+    "sleeping": [
+      "sleeping"
+    ],
+    "waking": [
+      "waking"
+    ]
+  },
+  "tiers": {
+    "working": [
+      {
+        "min": 3,
+        "anim": "building"
+      },
+      {
+        "min": 1,
+        "anim": "working"
+      }
+    ]
+  },
+  "reactions": {
+    "tapLeft": "tapLeft",
+    "tapRight": "tapRight",
+    "tickle": "tickle",
+    "annoyed": "annoyed",
+    "drag": "drag"
+  },
+  "roam": {
+    "anim": "walk",
+    "faces": "right"
+  },
+  "idlePool": {
+    "anims": [
+      {
+        "anim": "look",
+        "ms": 2100,
+        "weight": 2
+      },
+      {
+        "anim": "stretch",
+        "ms": 1630,
+        "weight": 1
+      }
+    ]
+  },
+  "antigem": {
+    "emoji": "🌱",
+    "tag": "Seedling in a pot",
+    "about": "A little seedling living in a terracotta pot whose two leaves show exactly how it feels.",
+    "treat": "💧",
+    "special": {
+      "name": "Bloom",
+      "emoji": "🌸",
+      "anim": "special",
+      "line": "Look, I bloomed! 🌸"
+    },
+    "moves": {
+      "dance": "dance",
+      "eat": "eat",
+      "special": "special",
+      "wave": "notification",
+      "look": "look",
+      "yawn": "waking",
+      "love": "attention",
+      "dizzy": "error",
+      "angry": "annoyed"
+    },
+    "lines": {
+      "hello": [
+        "Hello, sunshine! 🌱",
+        "Hi! I'm growing on you!",
+        "Leaf it to me!"
+      ],
+      "name": [
+        "I'm Sprout 🌱"
+      ],
+      "tap": [
+        "Eep! Mind my leaves!",
+        "Hehe, that tickles my roots!",
+        "I'm a plant, not a button!"
+      ],
+      "work": [
+        "Growing your code!",
+        "Putting down roots in this task!"
+      ],
+      "done": [
+        "All done! Fresh and green!",
+        "Ta-da! Fully grown!"
+      ],
+      "waiting": [
+        "{chat} needs you!",
+        "Psst! {chat} is waiting",
+        "{chat} has a question!"
+      ],
+      "error": [
+        "Oh no... I'm wilting.",
+        "That one didn't take root."
+      ],
+      "wake": [
+        "*yawn* Good morning, sun!",
+        "Unfolding my leaves..."
+      ],
+      "dance": [
+        "Sway, sway, sway!"
+      ],
+      "eat": [
+        "Ahh, fresh water!",
+        "Glug glug 💧"
+      ],
+      "special": [
+        "Ta-da! 🌸"
+      ],
+      "nap": [
+        "Folding my leaves for a nap..."
+      ]
+    },
+    "motion": {
+      "bob": 0,
+      "breathe": 0,
+      "squash": 0.5,
+      "tilt": 0.7,
+      "spin": false,
+      "shadow": 1,
+      "size": 1
+    },
+    "looks": [
+      {
+        "name": "Autumn",
+        "hue": -35,
+        "sat": 1.1,
+        "bright": 0.0
+      },
+      {
+        "name": "Glazed",
+        "hue": 160,
+        "sat": 0.9,
+        "bright": 0.02
+      },
+      {
+        "name": "Moonlight",
+        "hue": 0,
+        "sat": 0.45,
+        "bright": -0.06
+      }
+    ],
+    "events": {
+      "attention": [
+        {
+          "frame": 1,
+          "fx": "sparkles",
+          "count": 4
+        }
+      ],
+      "eat": [
+        {
+          "frame": 4,
+          "fx": "hearts",
+          "count": 3
+        }
+      ]
+    }
+  }
+}

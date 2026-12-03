@@ -1,0 +1,50 @@
+name: Publish the pet list
+
+# After a merge: build the downloads (previews, dist/<id>.zip) and commit them, then write index.json and the README
+# table with every download pinned to the commit that holds it (the app checks each file's sha256).
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'pets/**'
+      - 'tools/**'
+      - 'README.md'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set the committer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Build previews and downloads
+        run: python3 tools/build.py --zips
+
+      - name: Commit the downloads
+        run: |
+          git add pets dist
+          git diff --cached --quiet || git commit -m "Build pet downloads"
+
+      - name: Build index.json and the README table
+        run: python3 tools/build.py --index
+
+      - name: Commit the list
+        run: |
+          git add index.json README.md
+          git diff --cached --quiet || git commit -m "Update the pet list"
+          git push

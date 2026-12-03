@@ -1,0 +1,324 @@
+{
+  "format": "antigem-pet-index",
+  "format_version": 1,
+  "repository": "SantoshKurmi/antigem_pets",
+  "name": "AntiGem Pets",
+  "description": "Pets for AntiGem, made by the community.",
+  "pets": [
+    {
+      "id": "capy",
+      "name": "Capy",
+      "version": "1.0.0",
+      "description": "A very calm capybara with sleepy, content eyes. Nothing rattles it: it types slowly, finishes everything, and relaxes in a steaming little hot-spring tub with a towel on its head.",
+      "authors": [
+        {
+          "name": "AntiGem",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "capybara",
+        "calm",
+        "cute",
+        "chill",
+        "animal"
+      ],
+      "emoji": "🦫",
+      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/capy",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 224,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/capy/preview.png",
+      "preview_sha256": "e55f105ecf883465f9b17b61878b4a0ef9adc435b55a507e8dd2bfcd02ea2946",
+      "preview_commit": "",
+      "zip": "dist/capy.zip",
+      "size": 1654753,
+      "sha256": "adc840feb4c0c7801d6fe2b64fca143c24a2879165c45524d8443f33643323aa",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "hoot",
+      "name": "Hoot",
+      "version": "1.0.0",
+      "description": "A small scholarly owl in round glasses. Reads every line, takes notes and reviews your code, then spins its head all the way round when it's proud of the work.",
+      "authors": [
+        {
+          "name": "AntiGem",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "owl",
+        "bird",
+        "cute",
+        "scholar",
+        "glasses"
+      ],
+      "emoji": "🦉",
+      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/hoot",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 224,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/hoot/preview.png",
+      "preview_sha256": "fa2ef5b4dfbaee7300bd314bac1ba231dc171756603894a79da0197cf591e2cf",
+      "preview_commit": "",
+      "zip": "dist/hoot.zip",
+      "size": 1975579,
+      "sha256": "e92d625a199badb950ac72db701cb6811117e2a8a6de1589f25825e1cbc97147",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "inky",
+      "name": "Inky",
+      "version": "1.0.0",
+      "description": "A small, friendly octopus with freckles who codes with many arms at once, juggles tiny screens and puffs a cute ink cloud when it's excited. Loves shrimp!",
+      "authors": [
+        {
+          "name": "AntiGem",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "octopus",
+        "sea",
+        "cute",
+        "coding"
+      ],
+      "emoji": "🐙",
+      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/inky",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 204,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/inky/preview.png",
+      "preview_sha256": "3448a3329e21b60166ce3c8be9e343d340d3c0b1de62f0406bddf82480b2396f",
+      "preview_commit": "",
+      "zip": "dist/inky.zip",
+      "size": 2296148,
+      "sha256": "15829a86e89e78a97d7015812e81f29b0259e19efb25e44c63a58b280753f131",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "nibble",
+      "name": "Nibble",
+      "version": "1.0.0",
+      "description": "An energetic golden hamster with chubby cheeks that puff up when stuffed. Always busy, always nibbling, and happiest when sprinting in its tiny wheel.",
+      "authors": [
+        {
+          "name": "AntiGem",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "hamster",
+        "cute",
+        "energetic",
+        "rodent",
+        "animal"
+      ],
+      "emoji": "🐹",
+      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/nibble",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 224,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/nibble/preview.png",
+      "preview_sha256": "bdb442112be159605a125844d617fa1f20837606052a0bdbcdd250aedfd989e4",
+      "preview_commit": "",
+      "zip": "dist/nibble.zip",
+      "size": 1784831,
+      "sha256": "8808ccb939858483be5469aeffb294336b7fdcbf741ee78dd4ae4330b82beca3",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "version": "1.0.0",
+      "description": "A round, fluffy penguin chick that waddles across your screen, types with tiny flippers and does a belly slide when it's happy. Feed it a fish!",
+      "authors": [
+        {
+          "name": "AntiGem",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "penguin",
+        "bird",
+        "cute",
+        "winter"
+      ],
+      "emoji": "🐧",
+      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/pip",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 206,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/pip/preview.png",
+      "preview_sha256": "371b96a096b0a2658d6ff0d1a0c9f6319b07c88e2a97d5c08e06dc6565a7ea05",
+      "preview_commit": "",
+      "zip": "dist/pip.zip",
+      "size": 1978688,
+      "sha256": "3e52d46b9991329e829a4dcbe8a44691d0da0cabaddc0620542ba79431843ca2",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "sprout",
+      "name": "Sprout",
+      "version": "1.0.0",
+      "description": "A little seedling living in a terracotta pot. Its two leaves show how it feels: perky when happy, folded when sleepy, wilted when something breaks. Water it and watch it bloom!",
+      "authors": [
+        {
+          "name": "AntiGem",
+          "github": "SantoshKurmi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "plant",
+        "garden",
+        "cute",
+        "pot"
+      ],
+      "emoji": "🌱",
+      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/sprout",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 22,
+      "frames": 206,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/sprout/preview.png",
+      "preview_sha256": "4f9ed10bd0a16fe7f779211fe1b2ce40303d63e25d11c1eb12c6dfb5327d7c18",
+      "preview_commit": "",
+      "zip": "dist/sprout.zip",
+      "size": 2133967,
+      "sha256": "68e1739dbda746c63f29be078acb05a23866c6c30286473140c6d75938aba929",
+      "commit": "",
+      "updated": ""
+    }
+  ]
+}

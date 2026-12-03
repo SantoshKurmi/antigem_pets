@@ -1,0 +1,314 @@
+{
+  "scale": 3,
+  "pixel_art": false,
+  "fps": 8,
+  "animations": {
+    "idle": {
+      "frames": "frames/idle",
+      "fps": 6
+    },
+    "look": {
+      "frames": "frames/look",
+      "ms": 150
+    },
+    "stretch": {
+      "frames": "frames/stretch",
+      "ms": 120,
+      "loop": false
+    },
+    "thinking": {
+      "frames": "frames/thinking",
+      "fps": 7
+    },
+    "working": {
+      "frames": "frames/working",
+      "fps": 10
+    },
+    "building": {
+      "frames": "frames/building",
+      "fps": 11
+    },
+    "juggling": {
+      "frames": "frames/juggling",
+      "fps": 10
+    },
+    "sweeping": {
+      "frames": "frames/sweeping",
+      "fps": 8
+    },
+    "notification": {
+      "frames": "frames/notification",
+      "fps": 8
+    },
+    "attention": {
+      "frames": "frames/attention",
+      "fps": 10
+    },
+    "error": {
+      "frames": "frames/error",
+      "fps": 8
+    },
+    "sleeping": {
+      "frames": "frames/sleeping",
+      "fps": 3
+    },
+    "waking": {
+      "frames": "frames/waking",
+      "ms": 100,
+      "loop": false
+    },
+    "tapLeft": {
+      "frames": "frames/tapLeft",
+      "ms": [
+        80,
+        100,
+        110,
+        100,
+        110
+      ],
+      "loop": false
+    },
+    "tapRight": {
+      "frames": "frames/tapRight",
+      "ms": [
+        80,
+        100,
+        110,
+        100,
+        110
+      ],
+      "loop": false
+    },
+    "tickle": {
+      "frames": "frames/tickle",
+      "ms": 100,
+      "loop": false
+    },
+    "annoyed": {
+      "frames": "frames/annoyed",
+      "ms": 100,
+      "loop": false
+    },
+    "drag": {
+      "frames": "frames/drag",
+      "ms": 120
+    },
+    "walk": {
+      "frames": "frames/walk",
+      "fps": 12
+    },
+    "dance": {
+      "frames": "frames/dance",
+      "fps": 8
+    },
+    "eat": {
+      "frames": "frames/eat",
+      "ms": 110,
+      "loop": false
+    },
+    "special": {
+      "frames": "frames/special",
+      "ms": [
+        140,
+        120,
+        100,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        100,
+        160,
+        320
+      ],
+      "loop": false
+    }
+  },
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "working": [
+      "working"
+    ],
+    "juggling": [
+      "juggling"
+    ],
+    "sweeping": [
+      "sweeping"
+    ],
+    "notification": [
+      "notification"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "error": [
+      "error"
+    ],
+    "sleeping": [
+      "sleeping"
+    ],
+    "waking": [
+      "waking"
+    ]
+  },
+  "tiers": {
+    "working": [
+      {
+        "min": 3,
+        "anim": "building"
+      },
+      {
+        "min": 1,
+        "anim": "working"
+      }
+    ]
+  },
+  "reactions": {
+    "tapLeft": "tapLeft",
+    "tapRight": "tapRight",
+    "tickle": "tickle",
+    "annoyed": "annoyed",
+    "drag": "drag"
+  },
+  "roam": {
+    "anim": "walk",
+    "faces": "right"
+  },
+  "idlePool": {
+    "anims": [
+      {
+        "anim": "look",
+        "ms": 2100,
+        "weight": 2
+      },
+      {
+        "anim": "stretch",
+        "ms": 1440,
+        "weight": 1
+      }
+    ]
+  },
+  "antigem": {
+    "emoji": "🐹",
+    "tag": "An energetic hamster",
+    "about": "A chubby golden hamster who scurries through every task and stuffs its cheeks with sunflower seeds.",
+    "treat": "🌻",
+    "special": {
+      "name": "Wheel run",
+      "emoji": "🎡",
+      "anim": "special",
+      "line": "Wheee! Can't stop me!"
+    },
+    "moves": {
+      "dance": "dance",
+      "eat": "eat",
+      "special": "special",
+      "wave": "notification",
+      "look": "look",
+      "yawn": "waking",
+      "love": "attention",
+      "dizzy": "error",
+      "angry": "annoyed"
+    },
+    "lines": {
+      "hello": [
+        "Hi hi hi!",
+        "Let's go, let's go!",
+        "Nibble reporting in!"
+      ],
+      "name": [
+        "I'm Nibble 🐹"
+      ],
+      "tap": [
+        "Eep!",
+        "Hehe, again!",
+        "My cheeks!"
+      ],
+      "work": [
+        "Scurry scurry...",
+        "On it, super fast!"
+      ],
+      "done": [
+        "Done! What's next?",
+        "Finished! Snack time?"
+      ],
+      "waiting": [
+        "{chat} needs you!",
+        "Psst! {chat} has a question!",
+        "{chat} is waiting, hurry hurry!"
+      ],
+      "error": [
+        "Oops! I dropped it.",
+        "Eek, that didn't work!"
+      ],
+      "wake": [
+        "I'm up! I'm up!",
+        "Is it snack time?"
+      ],
+      "dance": [
+        "Wiggle wiggle!"
+      ],
+      "eat": [
+        "Seeds! Into the cheeks!",
+        "Nom nom nom!"
+      ],
+      "special": [
+        "Wheee! Can't stop me!"
+      ],
+      "nap": [
+        "Tiny nap..."
+      ]
+    },
+    "motion": {
+      "bob": 0,
+      "breathe": 0,
+      "squash": 0.5,
+      "tilt": 0.7,
+      "spin": false,
+      "shadow": 1,
+      "size": 1
+    },
+    "looks": [
+      {
+        "name": "Snow",
+        "hue": 0,
+        "sat": 0.15,
+        "bright": 0.18
+      },
+      {
+        "name": "Cinnamon",
+        "hue": -10,
+        "sat": 1.15,
+        "bright": -0.12
+      },
+      {
+        "name": "Silver",
+        "hue": 0,
+        "sat": 0.25,
+        "bright": 0.05
+      }
+    ],
+    "events": {
+      "attention": [
+        {
+          "frame": 1,
+          "fx": "sparkles",
+          "count": 4
+        }
+      ],
+      "eat": [
+        {
+          "frame": 2,
+          "fx": "hearts",
+          "count": 3
+        }
+      ]
+    }
+  }
+}

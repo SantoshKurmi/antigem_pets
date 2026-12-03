@@ -1,0 +1,16 @@
+name: Check pets
+
+# Every pull request: each pet must pass the same checks the app's import does.
+on:
+  pull_request:
+    paths:
+      - 'pets/**'
+      - 'tools/**'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every pet
+        run: python3 tools/build.py --check
