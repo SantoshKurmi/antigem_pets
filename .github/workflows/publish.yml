@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'pets/**'
+      - 'community/**'
       - 'tools/**'
       - 'README.md'
       - '.github/workflows/publish.yml'
@@ -43,8 +44,21 @@ jobs:
       - name: Build index.json and the README table
         run: python3 tools/build.py --index
 
+      # community pets (community/<id>.json): pinned to their maker's repository, checked like the pets here
+      # a listing that fails is left out (or keeps its last published version); the others are still published
+      - name: Add the community pets
+        id: community
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/community.py --publish
+
       - name: Commit the list
         run: |
           git add index.json README.md
           git diff --cached --quiet || git commit -m "Update the pet list"
           git push
+
+      - name: A community listing failed (see "Add the community pets")
+        if: steps.community.outcome == 'failure'
+        run: exit 1

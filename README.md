@@ -166,9 +166,17 @@ Test it in the app before you share it: zip `pack/` (or use `dist/<id>.zip`) and
 
 ## Share it here
 
-1. Fork this repository and add `pets/<id>/` (with `src/` if you like: it helps others learn and fix things).
-2. Run `python3 tools/build.py` and commit what it changed.
-3. Open a pull request. The check must pass.
+Your pet stays in **your own GitHub repository**. This repository only lists it: one small file in
+[`community/`](community/), pinned to the commit a maintainer reviewed. The Pet Store shows it with the others and
+downloads it from your repository after checking its SHA-256.
+
+1. Put the pet folder (`store.json`, `pack/`, and `src/` if you like) in a public repository and run
+   `python3 tools/build.py --pet <folder>` (copy `tools/` from here): it checks the pet and writes `preview.png` and
+   `<id>.zip` next to `store.json`. Commit and push them.
+2. Fork this repository, add `community/<id>.json` pointing at that commit, and open a pull request. The check must
+   pass, then a maintainer reviews the pet. Every pet and every update is reviewed.
+
+The details: [community/README.md](community/README.md).
 
 Rules: your own art (or art you may share under the licence you pick), no existing characters, brands or mascots,
 nothing unsafe for work, one pet per folder.

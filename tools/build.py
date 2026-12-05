@@ -7,6 +7,8 @@ and the pet table in README.md.
     python3 tools/build.py --check    only check (exit code 1 on errors); used on pull requests
     python3 tools/build.py --zips     check, then previews and zips only (the publish workflow commits these first)
     python3 tools/build.py --index    index.json and README.md only (downloads pinned to the commit of each zip)
+    python3 tools/build.py --pet <folder>   a pet in your own repository: check it and write <folder>/<id>.zip
+                                            (community pets, see community/README.md)
 
 A pet is pets/<id>/ with store.json, pack/ (pack.json + sheets) and preview.png (made from the first idle picture when
 missing). Errors stop a pet from being published; warnings are only shown. Python 3.8+, nothing else.
@@ -255,10 +257,10 @@ def check_preview(pet, rep):
         rep.warn('preview.png is over 400 KB: the store loads it for everyone')
 
 
-def write_zip(pid, pet, p):
-    """dist/<id>.zip: pack.json and its sheets, the same bytes every time (fixed dates, fixed order)."""
-    os.makedirs(DIST, exist_ok=True)
-    path = os.path.join(DIST, pid + '.zip')
+def write_zip(pid, pet, p, out_dir=DIST):
+    """<out_dir>/<id>.zip (dist/ by default): pack.json and its sheets, the same bytes every time (fixed dates, fixed order)."""
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, pid + '.zip')
     tmp = path + '.tmp'
     sheets = sorted({a['sheet'] for a in p['animations'].values()})
     with zipfile.ZipFile(tmp, 'w', zipfile.ZIP_DEFLATED) as z:
@@ -328,8 +330,39 @@ def write_readme(entries):
         open(README, 'w', encoding='utf-8').write(new)
 
 
+def pet_folder(folder):
+    """--pet <folder>: one pet kept in your own repository (a community pet, see community/README.md). Checks it like
+    the pets here, makes preview.png when missing, and writes <folder>/<id>.zip, the download the store lists."""
+    folder = os.path.abspath(folder)
+    store = load_json(os.path.join(folder, 'store.json'), Report('?'), 'store.json')
+    pid = store.get('id') if isinstance(store, dict) else None
+    rep = Report(pid or '?')
+    if not isinstance(pid, str) or not PET_ID.match(pid) or len(pid) > 40:
+        rep.error('store.json: "id" must be lowercase letters, digits and dashes (at most 40)')
+    else:
+        check_store(pid, store, rep)
+        p = check_pack(pid, folder, rep)
+        if p is not None and not rep.errors and not os.path.isfile(os.path.join(folder, 'preview.png')):
+            make_preview(folder, p, rep)
+        check_preview(folder, rep)
+    for w in rep.warnings:
+        print('  warning: %s' % w)
+    for e in rep.errors:
+        print('  ERROR   %s' % e)
+    if rep.errors:
+        sys.exit(1)
+    z = write_zip(pid, folder, p, folder)
+    if os.path.getsize(z) > ZIP_MAX:
+        print('  ERROR   the zip is over 64 MB')
+        sys.exit(1)
+    print('ok      %s %s → %s (commit it with store.json and preview.png)' % (pid, store['version'], os.path.relpath(z)))
+
+
 def main():
     args = sys.argv[1:]
+    if '--pet' in args:
+        pet_folder(args[args.index('--pet') + 1])
+        return
     check_only = '--check' in args
     zips = '--index' not in args
     index = '--zips' not in args and not check_only
